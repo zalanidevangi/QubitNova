@@ -1,0 +1,23 @@
+{
+  "name": "QuantumLab — Virtual Quantum Computer Simulator",
+  "short_name": "QuantumLab",
+  "description": "Design virtual quantum computers, build circuits with drag and drop, and run exact statevector simulations with Bloch spheres, amplitudes and real Shor, Grover and teleportation algorithms.",
+  "id": "/",
+  "start_url": "/lab",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#04050d",
+  "theme_color": "#04050d",
+  "lang": "en",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Workbench", "url": "/lab" },
+    { "name": "Algorithms", "url": "/algorithms" },
+    { "name": "Diagnostics", "url": "/diagnostics" }
+  ]
+}

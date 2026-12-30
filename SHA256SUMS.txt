@@ -1,0 +1,2 @@
+ecc1c73905de1459207e736edcd224cadd0189aea0158e0a397f7f958b05fed9  play-store/artifacts/quantumlab-1.0.0-release.aab
+49945cf62312f92a51501f320567f75fd6bef8759ad7d1a6f9958df4bf9ebe21  play-store/artifacts/quantumlab-1.0.0-release.apk
